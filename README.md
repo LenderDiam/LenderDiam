@@ -1,5 +1,5 @@
 <div align="center">
-  <img height="200" src="https://media.licdn.com/dms/image/v2/D4E16AQE9hppg_vN50A/profile-displaybackgroundimage-shrink_200_800/profile-displaybackgroundimage-shrink_200_800/0/1730118849170?e=1799884800&v=beta&t=oZxy04Ez2aj_MtuJrO6YYxgnmlfDkhKS6Le7RqQHHm4" alt="banniere" />
+  <img height="200" src="https://media.licdn.com/dms/image/v2/D4E16AQGKY6F0YdIkEw/profile-displaybackgroundimage-shrink_350_1400/B4EaLCCEqBIsAY-/0/1798551653301?e=1799884800&v=beta&t=YKVWRyh3Fo2T3U8SyoLzyZFRbD3cg76nPGeBSSJBQA8" alt="banniere" />
 
 <br><br><br><br>
   
